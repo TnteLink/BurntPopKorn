@@ -1,4 +1,4 @@
-# nogui
+# OMXPlayer
 
 [Follow author @PAksonov](https://twitter.com/PAksonov)
 
