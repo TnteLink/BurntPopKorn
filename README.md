@@ -1,4 +1,4 @@
-# OMXPlayer
+# BurntPopKorn
 
 [Follow author @PAksonov](https://twitter.com/PAksonov)
 
