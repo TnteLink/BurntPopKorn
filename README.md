@@ -1,4 +1,4 @@
-# upworkStat
+# nogui
 
 [Follow author @PAksonov](https://twitter.com/PAksonov)
 
